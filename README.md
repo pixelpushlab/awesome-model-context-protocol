@@ -340,6 +340,7 @@ Official Cloudflare server covering Workers, KV, R2, D1, DNS, Pages, and more. A
 | [**NASA MCP**](https://github.com/ProgramComputer/NASA-MCP-server) | NASA APOD, Mars Rover, Near-Earth Objects | TypeScript |
 | [**OpenAPI MCP**](https://github.com/snaggle-ai/openapi-mcp-server) | Auto-generate MCP tools from any OpenAPI spec | TypeScript |
 | [**Salesforce MCP**](https://github.com/salesforce/mcp-server-salesforce) | Official Salesforce CRM and SOQL queries | TypeScript |
+| [**IMBA Wallet Agent MCP**](https://github.com/IMBAwallet/agent-mcp) | Hosted keyless docs MCP (`imbawallet.com/mcp/docs`) + Ed25519 prepaid spend MCP (`imbawallet.com/mcp/spend`) for virtual Visa/Mastercard cards, 150+ country travel eSIMs, 20,000+ gift cards, and KYT screening (zero crypto-withdrawal endpoints) | TypeScript |
 
 ---
 

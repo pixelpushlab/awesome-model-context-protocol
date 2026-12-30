@@ -244,6 +244,7 @@ Official Cloudflare server covering Workers, KV, R2, D1, DNS, Pages, and more. A
 
 | Server | Description | Language |
 |--------|-------------|----------|
+| [**Altworthy**](https://github.com/robertkeus/altworthy-mcp) | Compare alternatives to Big Tech apps using dated sources for ownership and price | Rust (hosted) |
 | [**Fetch**](https://github.com/modelcontextprotocol/servers/tree/main/src/fetch) | Fetch any webpage and convert to Markdown — official Anthropic server | TypeScript |
 | [**Firecrawl**](https://github.com/firecrawl/firecrawl-mcp-server) | Scrape, crawl, and research the web; handles JS-heavy pages | TypeScript |
 | [**Playwright MCP**](https://github.com/microsoft/playwright-mcp) | Microsoft's official Playwright browser automation for MCP | TypeScript |
